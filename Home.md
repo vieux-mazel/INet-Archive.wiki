@@ -4,6 +4,9 @@ Welcome to the INet-Archive wiki!
   * Name
   * Description
   * Category (Àge/pop concernée)
-  * Ressources
-     * Tags 
-     * 
+  * Ressources => listed by category
+     * Description
+     * Tags (HasOne) 
+     * User (BelongsTo)
+     * Year
+     * Pièce jointe (AttachOne/AttachMany) 
